@@ -1,0 +1,7 @@
+# The Dark Pages
+
+> Mostafa Abu El Yazeid's personal social-platform project, under construction. This site is a project preview, not a launched social service.
+
+- [Project and bilingual podcast](https://consultantechfusions.github.io/the-dark-pages/): Concept and podcast in English and Arabic.
+- [Project introduction](https://mayasilentrevision.blogspot.com/2026/12/the-dark-pages-cave-themed-social.html): Background on the cave-themed design.
+- [Mostafa Abu El Yazeid's portfolio](https://consultantechfusions.github.io/mostafa-abu-el-yazeid/): More about the creator and his other projects.
